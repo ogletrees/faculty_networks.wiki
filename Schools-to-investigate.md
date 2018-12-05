@@ -1,12 +1,12 @@
 https://www.nrpa.org/certification/accreditation/coaprt/coaprt-accredited-academic-programs/
-Arkansas Tech University
-Arizona State University
-Northern Arizona University
-California Polytechnic State University
-California State University - Long Beach
-California State University - Chico
-California State University - Northridge
-California State University - Sacramento
+Arkansas Tech University  
+Arizona State University  
+Northern Arizona University  
+California Polytechnic State University  
+California State University - Long Beach  
+California State University - Chico  
+California State University - Northridge  
+California State University - Sacramento  
 California State University-Fresno
 San Francisco State University
 San Jose State University
