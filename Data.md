@@ -2,7 +2,7 @@ The data for this project is being compiled by me. To understand how faculty get
 
 The data needed will be:
 - first name
-- Last name
+- last name
 - institution person is at now
 - department at that institution
 - position currently
